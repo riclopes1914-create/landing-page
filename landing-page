@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviço Profissional</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #f8f9fc;
+    }
+
+    header img {
+      max-width: 160px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #003366;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      color: #444;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background-color: #0052cc;
+      color: #fff;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-size: 1rem;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #003d99;
+    }
+
+    footer {
+      background-color: #f1f1f1;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Substitua o src abaixo pela URL do seu logo ou use uma tag img -->
+    <img src="logo.png" alt="Logo da empresa">
+    <h1>Serviços Profissionais que Geram Resultados</h1>
+    <p>Especialistas prontos para entender suas necessidades e entregar soluções eficazes.</p>
+  </header>
+
+  <section>
+    <h2>Por que escolher a nossa empresa?</h2>
+    <p>Oferecemos serviços sob medida, atendimento personalizado e foco total nos resultados do seu negócio. Nosso time está pronto para ajudar você a alcançar seus objetivos com agilidade, transparência e excelência.</p>
+    
+    <a href="https://wa.me/551148030174" class="cta-button" target="_blank">
+      Fale com um especialista
+    </a>
+  </section>
+
+  <footer>
+    &copy; 2025 Sua Empresa. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
